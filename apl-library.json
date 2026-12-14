@@ -1,0 +1,20 @@
+{
+  "name": "pulsar_relay_client",
+  "package": "pulsar-relay-client",
+  "version": "1.0.0",
+  "title": "مكتبة pulsar_relay_client للغة APL",
+  "description": "مكتبة pulsar_relay_client للغة APL. كلمات عربية للغة APL تلف حزمة pulsar_relay_client.",
+  "entry": "pulsar_relay_client_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pulsar-relay-client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pulsar_relay_client"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pulsar_relay_client"
+}
